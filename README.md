@@ -9,6 +9,7 @@ This repository is a foundational project for Statistical Natural Language Proce
 - Example datasets for NLP analysis.
 - Jupyter notebooks and scripts for basic SNLP tasks.
 - Sample product review data for exploration and experimentation.
+- Presentation Link: https://www.canva.com/design/DAGpMYlHfnM/vJZGMSIgaGLVrmBYzNUvWQ/view?utm_content=DAGpMYlHfnM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb41827ee3b
 
 ## Quick Start
 
